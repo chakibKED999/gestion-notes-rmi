@@ -116,7 +116,6 @@ final class Pages {
               <input type="hidden" name="etudiant" value="%s"><input type="hidden" name="module" value="%s">
               <input type="hidden" name="version" value="%d">
               <label for="note">Note sur 20</label><input id="note" name="note" value="%s" inputmode="decimal" maxlength="5" required aria-describedby="aide-note">
-              <p class="help" id="aide-note">De 0 à 20. Vous pouvez saisir une virgule, par exemple 14,5.</p>
               <div class="actions"><button class="primary">Enregistrer la note</button><a href="/releve?etudiant=%s">Annuler</a></div>
             </form></div></div>""".formatted(id, titre, id, h(releve.etudiant().nom()), h(l.matiere().libelle()),
                 h(l.matiere().code()), l.matiere().coefficient(), l.note() == null ? "En attente" : nombre(l.note())+" / 20",
